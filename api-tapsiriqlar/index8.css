@@ -5,6 +5,10 @@
 }
 
 .loadingBar {
+    position: absolute;
+    left: 40%;
+    right: 60%;
+    bottom: 50%;
     width: 300px;
     height: 6px;
     background: #333;
@@ -13,6 +17,9 @@
 }
 
 .progress {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 40%;
     height: 100%;
     background: #00ffcc;
@@ -42,7 +49,6 @@
    background-color: #333;
     margin: 20px;
     border: 1px solid gray;
-    /* color: blanchedalmond; */
     text-align: center;
     word-wrap: break-word; 
 }
